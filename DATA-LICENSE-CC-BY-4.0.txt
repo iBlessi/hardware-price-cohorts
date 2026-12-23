@@ -1,0 +1,27 @@
+Data License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Lowell K. Wood IV / TechFuelHQ
+
+The datasets in data/ (CSV price series, matched-cohort indexes, observation
+snapshots, and ram-price-correction-2026-10-11.json) are licensed separately
+from the MIT-licensed source code under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
+
+Full legal text:  https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary:  https://creativecommons.org/licenses/by/4.0/
+
+You are free to:
+  Share - copy and redistribute the material in any medium or format.
+  Adapt - remix, transform, and build upon the material for any purpose,
+          even commercially.
+
+Under the following terms:
+  Attribution - You must give appropriate credit, provide a link to the
+  license, and indicate if changes were made.
+
+Suggested attribution:
+  TechFuelHQ US Retail Hardware Price Series & Matched-Cohort Indexes (CC BY 4.0)
+  https://techfuelhq.com/data/
+  Archival replication package: https://doi.org/10.5281/zenodo.25364755
+
+No warranty is expressed or implied.

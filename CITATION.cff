@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "hardware-price-cohorts: Matched-Cohort Hardware Price Indexing & MAD-Floored Inflection Detection"
+message: "If you use this software or dataset, please cite it using this metadata."
+type: software
+authors:
+  - family-names: Wood
+    given-names: Lowell K.
+    name-suffix: IV
+    affiliation: TechFuelHQ
+repository-code: "https://github.com/iBlessi/hardware-price-cohorts"
+url: "https://techfuelhq.com/data/"
+license:
+  - MIT
+  - CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-23"
+keywords:
+  - hardware-prices
+  - price-index
+  - matched-cohort
+  - mad
+  - time-series
+  - open-data
+references:
+  - type: dataset
+    title: "TechFuelHQ Q4 2026 to CES 2027 Hardware Street-Price Replication Package"
+    doi: "10.5281/zenodo.25364755"
+    url: "https://doi.org/10.5281/zenodo.25364755"
+    license: CC-BY-4.0
+  - type: dataset
+    title: "TechFuelHQ Open Hardware Verification Corpus v1.0.0"
+    doi: "10.5281/zenodo.25391953"
+    url: "https://doi.org/10.5281/zenodo.25391953"
+    license: CC-BY-4.0

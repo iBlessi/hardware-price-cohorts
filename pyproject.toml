@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hwprice"
+version = "1.0.0"
+description = "Dependency-free Python CLI for matched-cohort hardware price indexing and MAD-floored price-inflection detection."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE", "DATA-LICENSE-CC-BY-4.0.txt"]
+authors = [
+  { name = "Lowell K. Wood IV", email = "contact@techfuelhq.com" }
+]
+keywords = ["hardware", "price-index", "matched-cohort", "statistics", "cli"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+[project.urls]
+Homepage = "https://github.com/iBlessi/hardware-price-cohorts"
+Repository = "https://github.com/iBlessi/hardware-price-cohorts"
+Dataset = "https://techfuelhq.com/data/"
+
+[project.scripts]
+hwprice = "hwprice.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.data-files]
+"share/hwprice/data" = ["data/*.csv", "data/*.json"]

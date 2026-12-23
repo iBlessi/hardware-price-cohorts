@@ -1,0 +1,2 @@
+capture_date_utc,method_version,products_queried,eligible_models,median_premium_pct,min_premium_pct,max_premium_pct,median_cheapest_price_usd,publish_ready
+2026-12-22,cpu-street-price-newegg-affiliate-feed-v1,22,22,-11.2,-48.0,10.5,349.0,True

@@ -1,0 +1,2 @@
+capture_date_utc,method_version,products_queried,eligible_models,median_vs_list_pct,min_vs_list_pct,max_vs_list_pct,median_cheapest_price_usd,publish_ready
+2026-12-22,minipc-street-price-newegg-affiliate-feed-v1,25,25,0.0,-18.5,0.0,1099.99,True
