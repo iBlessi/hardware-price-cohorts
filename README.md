@@ -1,5 +1,7 @@
 # hardware-price-cohorts
 
+**Live price trackers (all 7 families):** [GPU Index](https://techfuelhq.com/data/gpu-price-index/) · [RAM $/GB](https://techfuelhq.com/data/ram-price-index/) · [SSD $/TB](https://techfuelhq.com/data/ssd-price-index/) · [HDD $/TB](https://techfuelhq.com/data/hdd-price-index/) · [CPU Index](https://techfuelhq.com/data/cpu-price-index/) · [OLED Monitors](https://techfuelhq.com/data/oled-monitor-price-index/) · [Mini PCs](https://techfuelhq.com/data/mini-pc-price-index/)
+
 Dependency-free Python 3 CLI and CC BY 4.0 US retail hardware price dataset for **matched-cohort indexing** and **MAD-floored price-inflection detection**.
 
 Variable-basket medians conflate price changes with SKU turnover: when the cheapest 2TB NVMe SSD or 8TB HDD goes out of stock, the basket median jumps even though no remaining SKU raised its price. `hwprice` tracks a pinned cohort inside each `method_version` era, refuses to carry forward missing members, and requires both the variable basket and the matched cohort to move together before confirming a spike or drop.
